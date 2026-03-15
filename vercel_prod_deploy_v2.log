@@ -1,0 +1,33 @@
+The "--name" option is deprecated (https://vercel.link/name-flag)
+Loading scopes…
+Searching for existing projects…
+> Auto-detected Project Settings for Vite
+
+Linked to anshultiwari9044-7207s-projects/career-guru (created .vercel and added it to .gitignore)
+Deploying anshultiwari9044-7207s-projects/career-guru
+Uploading [--------------------] (0.0B/3.6MB)
+Uploading [=====---------------] (925.2KB/3.6MB)
+Uploading [==========----------] (1.8MB/3.6MB)
+Uploading [===============-----] (2.7MB/3.6MB)
+Uploading [====================] (3.6MB/3.6MB)
+Inspect: https://vercel.com/anshultiwari9044-7207s-projects/career-guru/C3M94wttLHTW7KxHViPnpC5Uwxsn [5s]
+Production: https://career-guru-1w17owh9s-anshultiwari9044-7207s-projects.vercel.app [5s]
+https://career-guru-1w17owh9s-anshultiwari9044-7207s-projects.vercel.appBuilding...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Previous build caches not available.
+Building: Downloading 51 deployment files...
+Building: Downloading 51 deployment files...
+Building: Running "vercel build"
+Building: Vercel CLI 50.32.4
+Building: Installing dependencies...
+Building: added 137 packages in 4s
+Building: 25 packages are looking for funding
+Building: run `npm fund` for details
+Building: Running "npm run build"
+Building: > career-guru@0.0.0 build
+Building: > vite build
+Building: vite v5.4.21 building for production...
+Building: transforming...
+Terminate batch job (Y/N)? Terminate batch job (Y/N)? 

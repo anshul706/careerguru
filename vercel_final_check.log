@@ -1,0 +1,26 @@
+Retrieving project…
+Deploying anshultiwari9044-7207s-projects/career-guru
+Uploading [--------------------] (0.0B/2.8KB)
+Uploading [======--------------] (984.0B/2.8KB)
+Uploading [====================] (2.8KB/2.8KB)
+Inspect: https://vercel.com/anshultiwari9044-7207s-projects/career-guru/BRnLf5vzHk9FvnqxY3y6tydDpRVS [3s]
+Production: https://career-guru-1bk6wsdxx-anshultiwari9044-7207s-projects.vercel.app [3s]
+https://career-guru-1bk6wsdxx-anshultiwari9044-7207s-projects.vercel.appBuilding...
+Building...
+Building: Running build in Washington, D.C., USA (East) – iad1
+Building: Build machine configuration: 2 cores, 8 GB
+Building: Retrieving list of deployment files...
+Building: Downloading 55 deployment files...
+Building: Restored build cache from previous deployment (C3M94wttLHTW7KxHViPnpC5Uwxsn)
+Building: Running "vercel build"
+Building: Vercel CLI 50.32.4
+Building: Installing dependencies...
+Building: up to date in 673ms
+Building: 25 packages are looking for funding
+Building: run `npm fund` for details
+Building: Running "npm run build"
+Building: > career-guru@0.0.0 build
+Building: > vite build
+Building: vite v5.4.21 building for production...
+Building: transforming...
+Terminate batch job (Y/N)? Terminate batch job (Y/N)? 
